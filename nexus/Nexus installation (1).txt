@@ -1,6 +1,10 @@
-Pre-requisites:Create redhat(ami) server
+Pre-requisites: 
+
+Create redhat(ami) server
 Ensure that port 8081 is open in the AWS security group to allow access to the Nexus web interface.
+
 Installation Steps:
+
 1. Install Dependencies:
 First, install wget:
 sudo yum install wget -y
@@ -88,7 +92,7 @@ tail -f /opt/sonatype-work/nexus3/log/nexus.log
 13. Access the Nexus Web Interface:
 Once Nexus is running, open a browser and go to the following URL:
 
-http://<your_server_public_dns>:8081
+http://<your_server_public_dns>:8081(13.223.0.29)
 Default Credentials:
 
 Username: admin
